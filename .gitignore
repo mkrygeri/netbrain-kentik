@@ -1,0 +1,34 @@
+# ── Secrets / credentials ───────────────────────────────────────────────────
+.env
+.creds
+*.creds
+*.pem
+*.key
+
+# ── Local state / generated data ──────────────────────────────────────────────
+data/
+*.log
+
+# ── Vendored NetBrain API documentation (not distributed) ──────────────────────
+NetBrain-REST-API-R12.3a/
+
+# ── Internal working notes (not for publication) ───────────────────────────────
+INSTRUCTIONS.md
+QUESTIONS.md
+
+# ── Python ─────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── Editor / OS ──────────────────────────────────────────────────────────────
+.DS_Store
+.idea/
+.vscode/
+*.swp
